@@ -1,0 +1,6 @@
+{
+  "name": "Expense and Budget Tracker",
+  "description": "A full-stack personal finance dashboard that tracks expenses with AI auto-categorization, monthly reports, budgets, credit cards, subscriptions, and print-ready PDF layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
